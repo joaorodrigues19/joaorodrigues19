@@ -1,5 +1,6 @@
 ## Olá, eu sou João Rodrigues 👋
 
+- 🚀 Desenvolvedor Full Stack
 - 💻 Estudante de Análise e Desenvolvimento de Sistemas na Uniasselvi
 - 🌱 Entusiasta em conhecimento
 
